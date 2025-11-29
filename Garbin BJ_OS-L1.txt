@@ -1,0 +1,545 @@
+﻿Microsoft Windows [Version 10.0.26100.4946]
+(c) Microsoft Corporation. All rights reserved.
+
+
+C:\Users\Acer>cd downloads
+
+
+C:\Users\Acer\Downloads>mkdir OS-L1
+
+
+C:\Users\Acer\Downloads>cd OS-L1
+
+
+C:\Users\Acer\Downloads\OS-L1>mkdir "Operating Systems" Networks "Software Engineering"
+
+
+C:\Users\Acer\Downloads\OS-L1>tree
+Folder PATH listing for volume Acer
+Volume serial number is BC64-8A1A
+C:.
+├───Networks
+├───Operating Systems
+└───Software Engineering
+
+
+C:\Users\Acer\Downloads\OS-L1>cd "Operating Systems"
+
+
+C:\Users\Acer\Downloads\OS-L1\Operating Systems>mkdir Topics Students Instructor
+
+
+C:\Users\Acer\Downloads\OS-L1\Operating Systems>cd ..
+
+
+C:\Users\Acer\Downloads\OS-L1>tree
+Folder PATH listing for volume Acer
+Volume serial number is BC64-8A1A
+C:.
+├───Networks
+├───Operating Systems
+│   ├───Instructor
+│   ├───Students
+│   └───Topics
+└───Software Engineering
+
+
+C:\Users\Acer\Downloads\OS-L1>cd "Networks"
+
+
+C:\Users\Acer\Downloads\OS-L1\Networks>mkdir Topics Students Instructor
+
+
+C:\Users\Acer\Downloads\OS-L1\Networks>cd ..
+
+
+C:\Users\Acer\Downloads\OS-L1>tree
+Folder PATH listing for volume Acer
+Volume serial number is BC64-8A1A
+C:.
+├───Networks
+│   ├───Instructor
+│   ├───Students
+│   └───Topics
+├───Operating Systems
+│   ├───Instructor
+│   ├───Students
+│   └───Topics
+└───Software Engineering
+
+
+C:\Users\Acer\Downloads\OS-L1>cd "Software Engineering"
+
+
+C:\Users\Acer\Downloads\OS-L1\Software Engineering>mkdir Topics Students Instructor
+
+
+C:\Users\Acer\Downloads\OS-L1\Software Engineering>cd ..
+
+
+C:\Users\Acer\Downloads\OS-L1>tree
+Folder PATH listing for volume Acer
+Volume serial number is BC64-8A1A
+C:.
+├───Networks
+│   ├───Instructor
+│   ├───Students
+│   └───Topics
+├───Operating Systems
+│   ├───Instructor
+│   ├───Students
+│   └───Topics
+└───Software Engineering
+    ├───Instructor
+    ├───Students
+    └───Topics
+
+
+C:\Users\Acer\Downloads\OS-L1>cd "Operating Systems"
+
+
+C:\Users\Acer\Downloads\OS-L1\Operating Systems>mkdir Topics\Ch1\Ch2\Ch3\Ch4\Ch5
+
+
+C:\Users\Acer\Downloads\OS-L1\Operating Systems>cd ..
+
+
+C:\Users\Acer\Downloads\OS-L1>tree
+Folder PATH listing for volume Acer
+Volume serial number is BC64-8A1A
+C:.
+├───Networks
+│   ├───Instructor
+│   ├───Students
+│   └───Topics
+├───Operating Systems
+│   ├───Instructor
+│   ├───Students
+│   └───Topics
+│       └───Ch1
+│           └───Ch2
+│               └───Ch3
+│                   └───Ch4
+│                       └───Ch5
+└───Software Engineering
+    ├───Instructor
+    ├───Students
+    └───Topics
+
+
+C:\Users\Acer\Downloads\OS-L1>cd "Networks"
+
+
+C:\Users\Acer\Downloads\OS-L1\Networks>mkdir Topics\Ch1\Ch2\Ch3\Ch4\Ch5
+
+
+C:\Users\Acer\Downloads\OS-L1\Networks>cd ..
+
+
+C:\Users\Acer\Downloads\OS-L1>tree
+Folder PATH listing for volume Acer
+Volume serial number is BC64-8A1A
+C:.
+├───Networks
+│   ├───Instructor
+│   ├───Students
+│   └───Topics
+│       └───Ch1
+│           └───Ch2
+│               └───Ch3
+│                   └───Ch4
+│                       └───Ch5
+├───Operating Systems
+│   ├───Instructor
+│   ├───Students
+│   └───Topics
+│       └───Ch1
+│           └───Ch2
+│               └───Ch3
+│                   └───Ch4
+│                       └───Ch5
+└───Software Engineering
+    ├───Instructor
+    ├───Students
+    └───Topics
+
+
+C:\Users\Acer\Downloads\OS-L1>cd "Software Engineering"
+
+
+C:\Users\Acer\Downloads\OS-L1\Software Engineering>mkdir Topics\Ch1\Ch2\Ch3\Ch4\Ch5
+
+
+C:\Users\Acer\Downloads\OS-L1\Software Engineering>cd ..
+
+
+C:\Users\Acer\Downloads\OS-L1>tree
+Folder PATH listing for volume Acer
+Volume serial number is BC64-8A1A
+C:.
+├───Networks
+│   ├───Instructor
+│   ├───Students
+│   └───Topics
+│       └───Ch1
+│           └───Ch2
+│               └───Ch3
+│                   └───Ch4
+│                       └───Ch5
+├───Operating Systems
+│   ├───Instructor
+│   ├───Students
+│   └───Topics
+│       └───Ch1
+│           └───Ch2
+│               └───Ch3
+│                   └───Ch4
+│                       └───Ch5
+└───Software Engineering
+    ├───Instructor
+    ├───Students
+    └───Topics
+        └───Ch1
+            └───Ch2
+                └───Ch3
+                    └───Ch4
+                        └───Ch5
+
+
+C:\Users\Acer\Downloads\OS-L1>cd "Operating Systems\Students"
+
+
+C:\Users\Acer\Downloads\OS-L1\Operating Systems\Students>mkdir Allysa Avril Aeron Joshua Hilary "Angelo Reo" Glenda Kiko Leon
+
+
+C:\Users\Acer\Downloads\OS-L1\Operating Systems\Students>cd ..\..
+
+
+C:\Users\Acer\Downloads\OS-L1>tree
+Folder PATH listing for volume Acer
+Volume serial number is BC64-8A1A
+C:.
+├───Networks
+│   ├───Instructor
+│   ├───Students
+│   └───Topics
+│       └───Ch1
+│           └───Ch2
+│               └───Ch3
+│                   └───Ch4
+│                       └───Ch5
+├───Operating Systems
+│   ├───Instructor
+│   ├───Students
+│   │   ├───Aeron
+│   │   ├───Allysa
+│   │   ├───Angelo Reo
+│   │   ├───Avril
+│   │   ├───Glenda
+│   │   ├───Hilary
+│   │   ├───Joshua
+│   │   ├───Kiko
+│   │   └───Leon
+│   └───Topics
+│       └───Ch1
+│           └───Ch2
+│               └───Ch3
+│                   └───Ch4
+│                       └───Ch5
+└───Software Engineering
+    ├───Instructor
+    ├───Students
+    └───Topics
+        └───Ch1
+            └───Ch2
+                └───Ch3
+                    └───Ch4
+                        └───Ch5
+
+
+C:\Users\Acer\Downloads\OS-L1>move "Operating Systems\Students\Avril" "Networks\Students"
+        1 dir(s) moved.
+
+
+C:\Users\Acer\Downloads\OS-L1>move "Operating Systems\Students\Kiko" "Networks\Students"
+        1 dir(s) moved.
+
+
+C:\Users\Acer\Downloads\OS-L1>move "Operating Systems\Students\Leon" "Networks\Students"
+        1 dir(s) moved.
+
+
+C:\Users\Acer\Downloads\OS-L1>move "Operating Systems\Students\Aeron" "Software Engineering\Students"
+        1 dir(s) moved.
+
+
+C:\Users\Acer\Downloads\OS-L1>move "Operating Systems\Students\Hilary" "Software Engineering\Students"
+        1 dir(s) moved.
+
+
+C:\Users\Acer\Downloads\OS-L1>move "Operating Systems\Students\Angelo Reo" "Software Engineering\Students"
+        1 dir(s) moved.
+
+
+C:\Users\Acer\Downloads\OS-L1>tree
+Folder PATH listing for volume Acer
+Volume serial number is BC64-8A1A
+C:.
+├───Networks
+│   ├───Instructor
+│   ├───Students
+│   │   ├───Avril
+│   │   ├───Kiko
+│   │   └───Leon
+│   └───Topics
+│       └───Ch1
+│           └───Ch2
+│               └───Ch3
+│                   └───Ch4
+│                       └───Ch5
+├───Operating Systems
+│   ├───Instructor
+│   ├───Students
+│   │   ├───Allysa
+│   │   ├───Glenda
+│   │   └───Joshua
+│   └───Topics
+│       └───Ch1
+│           └───Ch2
+│               └───Ch3
+│                   └───Ch4
+│                       └───Ch5
+└───Software Engineering
+    ├───Instructor
+    ├───Students
+    │   ├───Aeron
+    │   ├───Angelo Reo
+    │   └───Hilary
+    └───Topics
+        └───Ch1
+            └───Ch2
+                └───Ch3
+                    └───Ch4
+                        └───Ch5
+
+
+C:\Users\Acer\Downloads\OS-L1>cd "Operating Systems"
+
+
+C:\Users\Acer\Downloads\OS-L1\Operating Systems>cd "Instructor"
+
+
+C:\Users\Acer\Downloads\OS-L1\Operating Systems\Instructor>MKDIR "CO Pascua"
+
+
+C:\Users\Acer\Downloads\OS-L1\Operating Systems\Instructor>cd ..\..
+
+
+C:\Users\Acer\Downloads\OS-L1>tree
+Folder PATH listing for volume Acer
+Volume serial number is BC64-8A1A
+C:.
+├───Networks
+│   ├───Instructor
+│   ├───Students
+│   │   ├───Avril
+│   │   ├───Kiko
+│   │   └───Leon
+│   └───Topics
+│       └───Ch1
+│           └───Ch2
+│               └───Ch3
+│                   └───Ch4
+│                       └───Ch5
+├───Operating Systems
+│   ├───Instructor
+│   │   └───CO Pascua
+│   ├───Students
+│   │   ├───Allysa
+│   │   ├───Glenda
+│   │   └───Joshua
+│   └───Topics
+│       └───Ch1
+│           └───Ch2
+│               └───Ch3
+│                   └───Ch4
+│                       └───Ch5
+└───Software Engineering
+    ├───Instructor
+    ├───Students
+    │   ├───Aeron
+    │   ├───Angelo Reo
+    │   └───Hilary
+    └───Topics
+        └───Ch1
+            └───Ch2
+                └───Ch3
+                    └───Ch4
+                        └───Ch5
+
+
+C:\Users\Acer\Downloads\OS-L1>cd "Networks"
+
+
+C:\Users\Acer\Downloads\OS-L1\Networks>cd "Instructor"
+
+
+C:\Users\Acer\Downloads\OS-L1\Networks\Instructor>mkdir "CO Pascua"
+
+
+C:\Users\Acer\Downloads\OS-L1\Networks\Instructor>cd ..\..
+
+
+C:\Users\Acer\Downloads\OS-L1>tree
+Folder PATH listing for volume Acer
+Volume serial number is BC64-8A1A
+C:.
+├───Networks
+│   ├───Instructor
+│   │   └───CO Pascua
+│   ├───Students
+│   │   ├───Avril
+│   │   ├───Kiko
+│   │   └───Leon
+│   └───Topics
+│       └───Ch1
+│           └───Ch2
+│               └───Ch3
+│                   └───Ch4
+│                       └───Ch5
+├───Operating Systems
+│   ├───Instructor
+│   │   └───CO Pascua
+│   ├───Students
+│   │   ├───Allysa
+│   │   ├───Glenda
+│   │   └───Joshua
+│   └───Topics
+│       └───Ch1
+│           └───Ch2
+│               └───Ch3
+│                   └───Ch4
+│                       └───Ch5
+└───Software Engineering
+    ├───Instructor
+    ├───Students
+    │   ├───Aeron
+    │   ├───Angelo Reo
+    │   └───Hilary
+    └───Topics
+        └───Ch1
+            └───Ch2
+                └───Ch3
+                    └───Ch4
+                        └───Ch5
+
+
+C:\Users\Acer\Downloads\OS-L1>cd "Software Engineering"
+
+
+C:\Users\Acer\Downloads\OS-L1\Software Engineering>cd "Instructor"
+
+
+C:\Users\Acer\Downloads\OS-L1\Software Engineering\Instructor>mkdir "COPascua"
+
+
+C:\Users\Acer\Downloads\OS-L1\Software Engineering\Instructor>cd ..\..
+
+
+C:\Users\Acer\Downloads\OS-L1>tree
+Folder PATH listing for volume Acer
+Volume serial number is BC64-8A1A
+C:.
+├───Networks
+│   ├───Instructor
+│   │   └───CO Pascua
+│   ├───Students
+│   │   ├───Avril
+│   │   ├───Kiko
+│   │   └───Leon
+│   └───Topics
+│       └───Ch1
+│           └───Ch2
+│               └───Ch3
+│                   └───Ch4
+│                       └───Ch5
+├───Operating Systems
+│   ├───Instructor
+│   │   └───CO Pascua
+│   ├───Students
+│   │   ├───Allysa
+│   │   ├───Glenda
+│   │   └───Joshua
+│   └───Topics
+│       └───Ch1
+│           └───Ch2
+│               └───Ch3
+│                   └───Ch4
+│                       └───Ch5
+└───Software Engineering
+    ├───Instructor
+    │   └───CO Pascua
+    ├───Students
+    │   ├───Aeron
+    │   ├───Angelo Reo
+    │   └───Hilary
+    └───Topics
+        └───Ch1
+            └───Ch2
+                └───Ch3
+                    └───Ch4
+                        └───Ch5
+
+
+C:\Users\Acer\Downloads\OS-L1>ren "Networks\Instructor\CO Pascua" "RPH Cabatic"
+
+
+C:\Users\Acer\Downloads\OS-L1>ren "Software Engineering\Instructor\CO Pascua" "HE Valdez"
+
+
+C:\Users\Acer\Downloads\OS-L1>tree
+Folder PATH listing for volume Acer
+Volume serial number is BC64-8A1A
+C:.
+├───Networks
+│   ├───Instructor
+│   │   └───RPH Cabatic
+│   ├───Students
+│   │   ├───Avril
+│   │   ├───Kiko
+│   │   └───Leon
+│   └───Topics
+│       └───Ch1
+│           └───Ch2
+│               └───Ch3
+│                   └───Ch4
+│                       └───Ch5
+├───Operating Systems
+│   ├───Instructor
+│   │   └───CO Pascua
+│   ├───Students
+│   │   ├───Allysa
+│   │   ├───Glenda
+│   │   └───Joshua
+│   └───Topics
+│       └───Ch1
+│           └───Ch2
+│               └───Ch3
+│                   └───Ch4
+│                       └───Ch5
+└───Software Engineering
+    ├───Instructor
+    │   └───HE Valdez
+    ├───Students
+    │   ├───Aeron
+    │   ├───Angelo Reo
+    │   └───Hilary
+    └───Topics
+        └───Ch1
+            └───Ch2
+                └───Ch3
+                    └───Ch4
+                        └───Ch5
+
+
+C:\Users\Acer\Downloads\OS-L1>
